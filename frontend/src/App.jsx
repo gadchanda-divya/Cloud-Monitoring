@@ -394,7 +394,7 @@ function App() {
         {/* Header */}
         <header style={styles.header}>
           <div>
-            <div style={styles.brand}>☁ CloudMonitor</div>
+            <div style={styles.brand}>☁ Cloud-Monitor</div>
             <p style={styles.muted}>
               Infrastructure Monitoring & Incident Management
             </p>
