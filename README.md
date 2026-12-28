@@ -106,18 +106,40 @@ Open the local URL displayed in the terminal, usually `http://localhost:5173`.
 - Automatic monitoring incident creation.
 - Automatic resolution of monitoring-generated incidents.
 
-## Code0 AI Development Experience
 
-The Code0 VS Code extension was used during development to assist with:
+## AI Development Experience – Code0
 
-1. Understanding the MERN application structure.
-2. Developing React dashboard components.
-3. Creating Express backend API routes.
-4. Debugging frontend and backend issues.
-5. Reviewing code structure and readability.
+Code0 was used as an AI development assistant during the development and review of this project. I independently reviewed the suggestions and verified the project workflows.
 
-The suggestions were reviewed and application workflows were tested during development. Specific activities and outcomes should reflect the actual work performed using Code0.
+### Development Activities
 
+1. **Project Architecture Review**
+   - Reviewed the MERN folder structure and frontend-backend communication.
+   - Identified API endpoints, database models, and data flow.
+   - Understood how incidents are created, fetched, and resolved.
+
+2. **React Dashboard Code Review**
+   - Reviewed React state management, monitoring logic, and incident handling.
+   - Identified UI styling, loading-state, and error-feedback improvements.
+   - Checked frontend API integration.
+
+3. **Backend Code Review**
+   - Reviewed MongoDB connection, Mongoose models, and Express routes.
+   - Identified validation, HTTP status code, security, and pagination improvements.
+   - Found a filename casing issue that could affect Linux deployment.
+
+4. **Incident Workflow Review**
+   - Reviewed manual incident creation and automatic incident detection.
+   - Identified duplicate incident risks and automatic resolution issues.
+   - Examined API failure handling and monitoring feedback.
+
+### How Code0 Helped
+
+Code0 helped me understand the project architecture, review implementation quality, identify potential bugs, and recognize improvements in validation, error handling, and maintainability.
+
+### Independent Verification
+
+I tested the application locally, checked the dashboard and incident workflows, reviewed the backend API behavior, and verified the GitHub repository and screenshots. I evaluated Code0 suggestions before deciding on changes.
 
 **Project Screenshots**
 
