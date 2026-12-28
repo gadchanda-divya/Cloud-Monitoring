@@ -61,7 +61,7 @@ Cloud-Monitoring-System/
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/gadchanda-divya/Cloud-Monitoring.git
 cd Cloud-Monitoring-System
 ```
 
