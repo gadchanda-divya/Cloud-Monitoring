@@ -139,7 +139,7 @@ The suggestions were reviewed and application workflows were tested during devel
 #Screenshot 6
 
 
-Screenshot 7
+#Screenshot 7
 
 ## Known Limitations
 
